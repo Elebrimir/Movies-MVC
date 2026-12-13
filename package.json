@@ -28,7 +28,7 @@
     "dotenv": "^16.3.1",
     "express": "^4.22.3",
     "jsonwebtoken": "^9.0.2",
-    "mongoose": "^8.24.10",
+    "mongoose": "^9.13.4",
     "nunjucks": "^3.2.4"
   }
 }
